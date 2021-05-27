@@ -7,4 +7,4 @@ The main purpose of this wiki is to be a reference point for everyone who either
 Mainly this plugin consists of PartModules, which add functionality to a single part.
 You can find a list of all PartModules here: 
 
-PartModules
+[PartModules](PartModules)
