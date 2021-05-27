@@ -35,4 +35,14 @@ This module copies the rotation of a *source transform * to a *destination trans
 - `destinationTransformName` <sub>_string_</sub> The name of the transform that should be pointed at another transform
 - `sourceTransformName` <sub>_string_</sub> The name of the transform to which the `destinationTransformName` should look at.
 - `referenceTransformName` <sub>_string_</sub> The name of the transform that should be used as a reference for the locked rotation
-- `constrainedAxis` <sub>_Axis_</sub> The axis whitch rotation should be locked.
+- `constrainedAxis` <sub>axis</sub> The axis whitch rotation should be locked. (Allowed values are X,Y and Z)
+
+## ModuleKerbetrotterEditorMesh
+This module controls in which situation a transform is visible. E.g. the transform is only visible in the VAB/SPH, but not in flight.
+
+#### Fields
+- `transformNames` <sub>_string_</sub> The name of the transforms that should only be visible in certain situations
+- `availableInFlight` <sub>_bool_</sub> When _true_, the transform is visible in flight, else it is not visible in flight. The default value is _true_
+- `availableInEditor` <sub>_bool_</sub> When _true_, the transform is visible in the VAB/SPH, else it is not visible. The default value is _true_
+
+
